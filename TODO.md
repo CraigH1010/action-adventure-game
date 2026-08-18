@@ -1,22 +1,11 @@
-TODO - feature/core-gameplay-ue5
+# Update TODO: next steps after initial commit
 
-Initial MVP checklist:
-- [x] Create branch feature/core-gameplay-ue5
-- [x] Add C++ module skeleton and core components
-- [x] Player character (movement + input)
-- [x] Basic combat component (attack cooldown)
-- [x] Health component with death event
-- [x] Enemy base class
-- [x] Pickup actor
-- [ ] Example level / map with placements
-- [ ] Blueprints wrapping C++ classes for rapid iteration
-- [ ] Placeholder assets (models, textures, sounds)
-- [ ] Monetization SDK integration (AdMob/IronSource) - placeholder hooks exist
-- [ ] IAP SKU configuration (placeholders)
-- [ ] Build scripts for Android/iOS
-- [ ] QA and playtesting
-
-Next actions for you:
-- Provide any art/audio/font assets to include
-- Provide real ad publisher IDs and IAP SKUs when ready
-- Test locally in Unreal Editor 5.3 and report issues
+- [x] Open branch and push initial C++ scaffold
+- [ ] Create Blueprint wrappers (BP_Player, BP_Enemy, BP_Pickup)
+- [ ] Add example Test_Level (.umap) with placed actors (manual step in editor)
+- [ ] Add placeholder assets to Unreal/Content/Placeholder (replace with real assets)
+- [ ] Implement simple enemy AI (patrol -> chase -> attack)
+- [ ] Implement attack trace and damage application
+- [ ] Integrate real monetization SDKs and add publisher/IAP IDs
+- [ ] Add CI build on self-hosted runner for Android packaging
+- [ ] Playtest and iterate

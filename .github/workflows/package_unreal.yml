@@ -1,0 +1,22 @@
+name: Package Unreal Project (zip)
+on: [push]
+
+jobs:
+  package_project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip Unreal folder
+        run: |
+          mkdir -p build_artifact
+          zip -r build_artifact/shadowquest_unreal_project.zip Unreal -x "Unreal/DerivedDataCache/*" "**/*.uasset" "**/*.umap" || true
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadowquest-project-zip
+          path: build_artifact/shadowquest_unreal_project.zip
+
+# Notes:
+# - This workflow does NOT build the UE project (runners don't have Unreal installed).
+# - It packages the Unreal folder and uploads it as an artifact so you can download and build locally or on a self-hosted runner with Unreal installed.
+# - For automated packaging/builds you must use a self-hosted runner with Unreal Engine 5.3 or use a dedicated CI that supports Unreal.

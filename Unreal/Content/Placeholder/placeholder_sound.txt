@@ -1,0 +1,1 @@
+Placeholder for sound: create an audio file named Placeholder_SFX.ogg and add to Unreal/Content/Placeholder

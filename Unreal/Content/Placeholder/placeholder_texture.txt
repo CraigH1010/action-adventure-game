@@ -1,0 +1,1 @@
+Placeholder for texture: create a PNG named Placeholder_Texture.png and add to Unreal/Content/Placeholder
