@@ -1,0 +1,26 @@
+# Self-hosted Unreal build workflow example
+
+name: Self-hosted UE Build
+on:
+  push:
+    branches:
+      - feature/core-gameplay-ue5
+
+jobs:
+  build_unreal:
+    runs-on: [self-hosted, linux, ue5]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          echo "This job expects a self-hosted runner with Unreal Engine 5.3 installed and configured."
+      - name: Build project (example)
+        run: |
+          # Example: run your platform-specific build script here
+          # ./Scripts/build_android.sh
+          echo "Replace this with your real build command on the self-hosted runner."
+
+# IMPORTANT:
+# - You must register and configure a self-hosted runner with labels matching runs-on above.
+# - Ensure the runner has dependencies (Android SDK/NDK, Xcode for macOS, etc.) and correct environment variables.
